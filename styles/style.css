@@ -1,1 +1,415 @@
-/* место для вашего кода */
+/* --- ШАПКА --- */
+.header {
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    align-items: flex-start;
+    padding: 92px 50px 0 50px;
+    background-color: #ffffff;
+}
+
+.header__menu {
+    padding-top: 41px;
+}
+
+.header__links-list {
+    display: flex;
+    gap: 38px;
+}
+
+.header__links-list-item {
+    list-style: circle;
+    color: #000000;
+}
+
+.header__links-list-item_no-bullit {
+    list-style: none;
+}
+
+.header__link {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1;
+    color: #000000;
+    transition: opacity 0.3s;
+}
+
+.header__link_active {
+    text-decoration: underline;
+}
+
+.header__link:hover {
+    opacity: 0.7;
+}
+
+.header__logo {
+    display: block;
+    width: 148px;
+    height: 105px;
+}
+
+.address {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.header__address {
+    justify-self: end;
+    width: 240px;
+    padding-top: 3px;
+}
+
+.header__address .address__link,
+.header__address .address__text {
+    font-size: 18px;
+    line-height: 24.3px;
+    color: #000000;
+}
+
+.address__link {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.address__link:hover {
+    text-decoration: none;
+}
+
+.address__text {
+    margin: 0;
+}
+
+/* --- ОБЛОЖКА --- */
+.cover {
+    position: relative;
+    min-height: 757px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-size: cover;
+    background-position: center;
+    margin-top: 0;
+    padding: 0 50px;
+    background-image: url('https://images.unsplash.com/photo-1579546929518-9e396f3cc809?ixlib=rb-4.0.3&auto=format&fit=crop&w=1100&q=80');
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.cover__title,
+.cover__description {
+    position: relative;
+    z-index: 2;
+}
+
+.cover__title {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 30px;
+    margin: 0;
+    padding-top: 165px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.aligned-text {
+    display: block;
+}
+
+.aligned-text_left {
+    text-align: left;
+}
+
+.aligned-text_center {
+    text-align: center;
+}
+
+.aligned-text_right {
+    text-align: right;
+}
+
+.cover__description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 51px;
+    margin-bottom: 50px;
+    border: 1px solid transparent;
+}
+
+.cover__description-text {
+    font-size: 22px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    word-spacing: 15px;
+    margin: 0;
+    color: #ffffff;
+}
+
+.bet-button {
+    border: 1px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    z-index: 2;
+}
+
+.bet-button:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+.lots {
+    padding: 60px 24px;
+    background-color: #ffffff;
+}
+
+.lots__heading {
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.lots__card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    /* Уменьшили зазор между карточками */
+}
+
+.lots__card-list-item {
+    width: 330px;
+    /* Уменьшили ширину на 4px, чтобы точно влезло */
+    height: 596px;
+}
+
+.card-link {
+    display: block;
+    height: 100%;
+    text-decoration: none;
+}
+
+.card {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+}
+
+.card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.card__title,
+.card__text {
+    position: relative;
+    z-index: 2;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: #ffffff;
+}
+
+.card__title {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-color: #fff;
+    text-underline-offset: 4px;
+    margin-top: 48px;
+    margin-bottom: 0;
+}
+
+.card__text {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: auto;
+    margin-bottom: 48px;
+}
+
+.lots__look-more-link {
+    display: inline-block;
+    margin-top: 74px;
+    margin-left: 40px;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    color: #000000;
+}
+
+.card_type_film {
+    background-image: url('https://images.unsplash.com/photo-1485846234645-a62644f84728?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');
+}
+
+.card_type_book {
+    background-image: url('https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');
+}
+
+.card_type_picture {
+    background-image: url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');
+}
+
+/* --- ОБ АУКЦИОНЕ --- */
+.about {
+    display: grid;
+    grid-template-columns: 240px 693px;
+    justify-content: space-between;
+    padding: 80px 24px;
+    margin-top: 50px;
+    background-color: #ffffff;
+}
+
+.about__logo {
+    width: 240px;
+    height: 240px;
+    background-color: #000000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.about__title {
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 30px 0;
+    line-height: 1;
+    color: #000000;
+}
+
+.about__text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.about__text p {
+    margin: 0;
+}
+
+/* --- ПОДВАЛ --- */
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: flex-start;
+    padding: 50px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    background-color: #ffffff;
+}
+
+.footer__address {
+    justify-self: start;
+    padding-left: 50px;
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer__address .address__link,
+.footer__address .address__text {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    line-height: 1.35;
+    color: #000000;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer__address .address__text {
+    text-decoration: none;
+}
+
+.footer__menu {
+    justify-self: center;
+}
+
+.footer__menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer__menu-link {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    line-height: 1.35;
+    color: #000000;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer__menu-link_active {
+    text-decoration: none;
+}
+
+.footer__social-list {
+    justify-self: end;
+    padding-right: 50px;
+    display: flex;
+    gap: 48px;
+}
+
+.footer__social-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000000;
+    text-decoration: none;
+}
+
+.footer__menu-link:hover,
+.footer__social-link:hover,
+.footer__address .address__link:hover {
+    opacity: 0.7;
+}
